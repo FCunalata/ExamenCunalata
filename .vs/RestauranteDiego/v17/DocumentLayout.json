@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|c:\\users\\diego\\source\\repos\\restaurantediego\\restaurantediego\\controllers\\ordendetallecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|solutionrelative:restaurantediego\\controllers\\ordendetallecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|c:\\users\\diego\\source\\repos\\restaurantediego\\restaurantediego\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|solutionrelative:restaurantediego\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|c:\\users\\diego\\source\\repos\\restaurantediego\\restaurantediego\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|solutionrelative:restaurantediego\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|c:\\users\\diego\\source\\repos\\restaurantediego\\restaurantediego\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|solutionrelative:restaurantediego\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|c:\\users\\diego\\source\\repos\\restaurantediego\\restaurantediego\\models\\entidades\\ordendetallemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|solutionrelative:restaurantediego\\models\\entidades\\ordendetallemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|c:\\users\\diego\\source\\repos\\restaurantediego\\restaurantediego\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|solutionrelative:restaurantediego\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|c:\\users\\diego\\source\\repos\\restaurantediego\\restaurantediego\\views\\ordendetalle\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|solutionrelative:restaurantediego\\views\\ordendetalle\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|c:\\users\\diego\\source\\repos\\restaurantediego\\restaurantediego\\models\\entidades\\clientemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|solutionrelative:restaurantediego\\models\\entidades\\clientemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|c:\\users\\diego\\source\\repos\\restaurantediego\\restaurantediego\\views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|solutionrelative:restaurantediego\\views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|c:\\users\\diego\\source\\repos\\restaurantediego\\restaurantediego\\migrations\\20250823031052_nombredelamigracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD82075C-77C4-4A95-8C99-D2B9FF51D00D}|RestauranteDiego\\RestauranteDiego.csproj|solutionrelative:restaurantediego\\migrations\\20250823031052_nombredelamigracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 52,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "RestauranteDiego\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "RestauranteDiego\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T04:12:52.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "RestauranteDiego\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "RestauranteDiego\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T04:05:07.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RestauranteDiego\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RestauranteDiego\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAiwCUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-23T03:52:56.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Views\\OrdenDetalle\\Index.cshtml",
+              "RelativeDocumentMoniker": "RestauranteDiego\\Views\\OrdenDetalle\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Views\\OrdenDetalle\\Index.cshtml",
+              "RelativeToolTip": "RestauranteDiego\\Views\\OrdenDetalle\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-23T03:49:28.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdenDetalleController.cs",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Controllers\\OrdenDetalleController.cs",
+              "RelativeDocumentMoniker": "RestauranteDiego\\Controllers\\OrdenDetalleController.cs",
+              "ToolTip": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Controllers\\OrdenDetalleController.cs",
+              "RelativeToolTip": "RestauranteDiego\\Controllers\\OrdenDetalleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T03:42:38.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250823031052_NombreDeLaMigracion.cs",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Migrations\\20250823031052_NombreDeLaMigracion.cs",
+              "RelativeDocumentMoniker": "RestauranteDiego\\Migrations\\20250823031052_NombreDeLaMigracion.cs",
+              "ToolTip": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Migrations\\20250823031052_NombreDeLaMigracion.cs",
+              "RelativeToolTip": "RestauranteDiego\\Migrations\\20250823031052_NombreDeLaMigracion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T03:10:52.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClienteModel.cs",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Models\\Entidades\\ClienteModel.cs",
+              "RelativeDocumentMoniker": "RestauranteDiego\\Models\\Entidades\\ClienteModel.cs",
+              "ToolTip": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Models\\Entidades\\ClienteModel.cs",
+              "RelativeToolTip": "RestauranteDiego\\Models\\Entidades\\ClienteModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T02:57:08.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\appsettings.json",
+              "RelativeDocumentMoniker": "RestauranteDiego\\appsettings.json",
+              "ToolTip": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\appsettings.json",
+              "RelativeToolTip": "RestauranteDiego\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-23T02:34:55.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrdenDetalleModel.cs",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Models\\Entidades\\OrdenDetalleModel.cs",
+              "RelativeDocumentMoniker": "RestauranteDiego\\Models\\Entidades\\OrdenDetalleModel.cs",
+              "ToolTip": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Models\\Entidades\\OrdenDetalleModel.cs",
+              "RelativeToolTip": "RestauranteDiego\\Models\\Entidades\\OrdenDetalleModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T02:04:30.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Views\\Clientes\\Index.cshtml",
+              "RelativeDocumentMoniker": "RestauranteDiego\\Views\\Clientes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DIEGO\\source\\repos\\RestauranteDiego\\RestauranteDiego\\Views\\Clientes\\Index.cshtml",
+              "RelativeToolTip": "RestauranteDiego\\Views\\Clientes\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAC4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-23T01:54:32.698Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
